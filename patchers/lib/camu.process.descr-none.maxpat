@@ -4,12 +4,12 @@
         "appversion": {
             "major": 9,
             "minor": 2,
-            "revision": 0,
+            "revision": 1,
             "architecture": "x64",
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 322.0, 428.0, 1190.0, 554.0 ],
+        "rect": [ 322.0, 428.0, 1381.0, 680.0 ],
         "openinpresentation": 1,
         "gridsize": [ 10.0, 10.0 ],
         "lefttoolbarpinned": 2,
@@ -323,7 +323,7 @@
                     "numoutlets": 1,
                     "outlettype": [ "" ],
                     "patching_rect": [ 557.0, 96.0, 167.0, 22.0 ],
-                    "text": "tut5c-corpus audio descr0"
+                    "text": "corpus 0 0"
                 }
             },
             {
@@ -348,7 +348,7 @@
                     "numinlets": 0,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 425.0, 178.70001200000002, 128.0, 22.0 ],
+                    "patching_rect": [ 425.0, 178.70001200000002, 172.0, 22.0 ],
                     "text": "r #1-process"
                 }
             },
