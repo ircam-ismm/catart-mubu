@@ -3,8 +3,8 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 0,
+            "minor": 2,
+            "revision": 1,
             "architecture": "x64",
             "modernui": 1
         },
@@ -119,8 +119,8 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 0,
+                            "minor": 2,
+                            "revision": 1,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -289,7 +289,7 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
                                     "patching_rect": [ 158.0, 273.0, 157.0, 22.0 ],
-                                    "text": "1 10 17  03/10/2025 11017"
+                                    "text": "1 11 0  10/07/2026 11100"
                                 }
                             },
                             {
@@ -540,8 +540,8 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 0,
+                            "minor": 2,
+                            "revision": 1,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -814,6 +814,7 @@
                     "outlettype": [ "", "", "" ],
                     "patching_rect": [ 397.5, 901.0, 140.0, 22.0 ],
                     "saved_object_attributes": {
+                        "savegui": 0,
                         "verbose": 1
                     },
                     "text": "mubu.track corpus audio"
@@ -850,6 +851,7 @@
                     "outlettype": [ "", "", "" ],
                     "patching_rect": [ 241.83760825792945, 901.0, 140.0, 22.0 ],
                     "saved_object_attributes": {
+                        "savegui": 0,
                         "verbose": 1
                     },
                     "text": "mubu.track corpus descr"
@@ -1082,8 +1084,8 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 0,
+                            "minor": 2,
+                            "revision": 1,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -1664,8 +1666,8 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 0,
+                            "minor": 2,
+                            "revision": 1,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -1962,8 +1964,8 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 0,
+                            "minor": 2,
+                            "revision": 1,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -2315,6 +2317,7 @@
                                     "outlettype": [ "", "", "" ],
                                     "patching_rect": [ 534.0, 197.275269, 142.0, 22.0 ],
                                     "saved_object_attributes": {
+                                        "savegui": 0,
                                         "verbose": 1
                                     },
                                     "text": "mubu.track corpus descr"
@@ -3617,6 +3620,7 @@
                     "cursor_circlewidth": 0.0,
                     "cursor_color": [ 0.776471, 0.066667, 0.066667, 0.286275 ],
                     "cursor_crossheight": -1.0,
+                    "cursor_crosssizeunit": 1,
                     "cursor_crosswidth": -1.0,
                     "cursor_followmouse": 0,
                     "cursor_label": "",
@@ -3630,19 +3634,20 @@
                     "cursor_noringoffset": 0,
                     "cursor_numextracursors": 0,
                     "cursor_outputdata": 0,
-                    "cursor_position": [ 0.0, 0.151137382376524 ],
+                    "cursor_position": [ 3139.694040485964, 0.3713019981103785 ],
                     "cursor_shape": "cross",
-                    "cursor_size": 1,
-                    "cursor_sizeunit": 1,
+                    "cursor_size": 1.0,
+                    "cursor_sizeunit": 0,
                     "cursor_symbol": "circle",
                     "cursor_symboledgecolor": [ 1.0, 0.0, 0.0, 0.5 ],
                     "cursor_symbolfillcolor": [ 1.0, 0.0, 0.0, 0.5 ],
                     "cursor_symbolfilled": 1,
                     "cursor_symbolheight": 0.0,
+                    "cursor_symbolsizeunit": 1,
                     "cursor_symbolwidth": 0.0,
                     "cursor_visible": 1,
                     "dirtypatcher": 1,
-                    "domain_bounds": [ 1845.854119860442, 4107.713003100694 ],
+                    "domain_bounds": [ 2799.91748046875, 4068.703369140625 ],
                     "domainruler_bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                     "domainruler_bgcolordefault": 0,
                     "domainruler_fgcolor": [ 0.0, 0.0, 0.0, 1.0 ],
@@ -3657,6 +3662,7 @@
                     "domainscrollbar_size": 10,
                     "domainscrollbar_visible": 0,
                     "embed": 0,
+                    "enablemousewheel": 1,
                     "externalfiles": 1,
                     "filename": "",
                     "foremost": 2,
@@ -3665,7 +3671,9 @@
                     "layout": 0,
                     "maintrack": -1,
                     "maxclass": "imubu",
-                    "mousewheelscroll": 0,
+                    "mousewheelscroll": 1,
+                    "mousewheelshiftstep": 40,
+                    "mousewheelstep": 4,
                     "name": "corpus",
                     "numinlets": 1,
                     "numoutlets": 1,
@@ -3675,6 +3683,7 @@
                     "outlettype": [ "" ],
                     "outputkeys": 1,
                     "outputmouse": 1,
+                    "outputrangeselection": 0,
                     "outputselection": 1,
                     "outputtimeselection": 0,
                     "outputvalues": 1,
@@ -3683,6 +3692,10 @@
                     "patching_rect": [ 587.5, 250.0, 627.5, 530.799988 ],
                     "presentation": 1,
                     "presentation_rect": [ 576.5, 165.0, 627.5, 530.799988 ],
+                    "rangeruler_bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
+                    "rangeruler_bgcolordefault": 1,
+                    "rangeruler_fgcolor": [ 0.129412, 0.129412, 0.129412, 1.0 ],
+                    "rangeruler_fgcolordefault": 1,
                     "rangeruler_grid": 0,
                     "rangeruler_size": 35,
                     "rangeruler_visible": 1,
@@ -3690,6 +3703,8 @@
                     "region_color": [ 0.8, 0.7, 0.7, 1.0 ],
                     "region_visible": 1,
                     "resamplefiles": 1,
+                    "ringmaster": -1,
+                    "scrollabledomain": 0,
                     "snaprate": 1000.0,
                     "splitbars_color": [ 1.0, 0.0, 0.0, 1.0 ],
                     "splitbars_size": 2,
@@ -3699,7 +3714,7 @@
                     "tabs_position": 0,
                     "tabs_size": 20,
                     "tabs_visible": 1,
-                    "tabsbgcolordefault": 1,
+                    "tabsbgcolordefault": 0,
                     "tabsfgcolordefault": 1,
                     "tool": "cursor",
                     "toolbar_bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
@@ -3711,6 +3726,7 @@
                     "useplaceholders": 1,
                     "varname": "editor",
                     "verbose": 1,
+                    "vieworder": [ "default" ],
                     "windresize": 0
                 }
             },
@@ -3884,9 +3900,11 @@
                         "dirtypatcher": 1,
                         "embed": 0,
                         "externalfiles": 1,
+                        "maintrack": -1,
                         "parameter_enable": 0,
                         "parameter_mappable": 0,
                         "resamplefiles": 1,
+                        "ringmaster": -1,
                         "savegui": 0,
                         "snaprate": 1000.0,
                         "verbose": 1
@@ -4010,6 +4028,7 @@
                     "presentation_rect": [ 242.5, 164.5, 216.0, 22.0 ],
                     "setminmax": [ 0.0, 1.0 ],
                     "setstyle": 1,
+                    "size": 7,
                     "slidercolor": [ 0.516304, 0.516304, 0.516304, 1.0 ]
                 }
             },
@@ -4970,6 +4989,14 @@
             "obj-54::obj-113": [ "umenu[2]", "DescrName", 0 ],
             "obj-55::obj-113": [ "umenu[3]", "DescrName", 0 ],
             "obj-67": [ "live.gain~", "Volume", 0 ],
+            "parameterbanks": {
+                "0": {
+                    "index": 0,
+                    "name": "",
+                    "parameters": [ "-", "-", "-", "-", "-", "-", "-", "-" ],
+                    "buttons": [ "-", "-", "-", "-", "-", "-", "-", "-" ]
+                }
+            },
             "parameter_overrides": {
                 "obj-17::obj-113": {
                     "parameter_invisible": 0,

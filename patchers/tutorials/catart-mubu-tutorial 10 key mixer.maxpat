@@ -9,7 +9,7 @@
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 559.0, 122.0, 1849.0, 974.0 ],
+        "rect": [ 559.0, 122.0, 1640.0, 912.0 ],
         "gridsize": [ 5.0, 5.0 ],
         "boxes": [
             {
@@ -3825,7 +3825,6 @@
                                         "rect": [ 100.0, 125.0, 823.0, 892.0 ],
                                         "default_fontsize": 9.0,
                                         "toolbarvisible": 0,
-                                        "visible": 1,
                                         "boxes": [
                                             {
                                                 "box": {
@@ -6818,7 +6817,6 @@
                                 "box": {
                                     "angle": 270.0,
                                     "bgcolor": [ 0.862745, 0.870588, 0.878431, 1.0 ],
-                                    "hidden": 1,
                                     "id": "obj-189",
                                     "maxclass": "panel",
                                     "mode": 0,
@@ -6835,7 +6833,6 @@
                                 "box": {
                                     "angle": 270.0,
                                     "bgcolor": [ 0.862745, 0.870588, 0.878431, 1.0 ],
-                                    "hidden": 1,
                                     "id": "obj-190",
                                     "maxclass": "panel",
                                     "mode": 0,
@@ -6852,7 +6849,6 @@
                                 "box": {
                                     "angle": 270.0,
                                     "bgcolor": [ 0.862745, 0.870588, 0.878431, 1.0 ],
-                                    "hidden": 1,
                                     "id": "obj-191",
                                     "maxclass": "panel",
                                     "mode": 0,
@@ -6869,7 +6865,6 @@
                                 "box": {
                                     "angle": 270.0,
                                     "bgcolor": [ 0.862745, 0.870588, 0.878431, 1.0 ],
-                                    "hidden": 1,
                                     "id": "obj-192",
                                     "maxclass": "panel",
                                     "mode": 0,
@@ -6886,7 +6881,6 @@
                                 "box": {
                                     "angle": 270.0,
                                     "bgcolor": [ 0.862745, 0.870588, 0.878431, 1.0 ],
-                                    "hidden": 1,
                                     "id": "obj-193",
                                     "maxclass": "panel",
                                     "mode": 0,
@@ -8346,7 +8340,7 @@
                                     "outlettype": [ "", "", "", "" ],
                                     "patching_rect": [ 706.0, 8.5, 111.0, 35.0 ],
                                     "restore": {
-                                        "select-keys": [ 1, 1, 1, 1, 1 ],
+                                        "select-keys": [ 1 ],
                                         "transpose[1]": [ 1 ],
                                         "transpose[2]": [ 1 ],
                                         "voices": [ "voices:" ]
@@ -8636,12 +8630,11 @@
                             {
                                 "box": {
                                     "id": "obj-4",
-                                    "linecount": 2,
                                     "maxclass": "newobj",
                                     "numinlets": 1,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 335.0, 186.0, 31.0, 35.0 ],
+                                    "patching_rect": [ 335.0, 175.5, 36.0, 22.0 ],
                                     "text": "defer"
                                 }
                             },
@@ -11127,7 +11120,7 @@
                                     "presentation_rect": [ 3.0, 119.0, 219.0, 729.5 ],
                                     "rowhead": 1,
                                     "rowheight": 22,
-                                    "rows": 6,
+                                    "rows": 1,
                                     "selmode": 5,
                                     "varname": "key-values",
                                     "vscroll": 0
@@ -11135,7 +11128,7 @@
                             },
                             {
                                 "box": {
-                                    "disabled": [ 0, 0, 0, 0, 0 ],
+                                    "disabled": [ 0 ],
                                     "id": "obj-34",
                                     "itemtype": 1,
                                     "maxclass": "radiogroup",
@@ -11144,11 +11137,11 @@
                                     "offset": 22,
                                     "outlettype": [ "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 497.0, 137.5, 18.0, 112.0 ],
+                                    "patching_rect": [ 497.0, 137.5, 18.0, 24.0 ],
                                     "presentation": 1,
-                                    "presentation_rect": [ 224.0, 139.0, 18.0, 112.0 ],
-                                    "size": 5,
-                                    "values": [ 1, 1, 1, 1, 1 ],
+                                    "presentation_rect": [ 224.0, 139.0, 18.0, 24.0 ],
+                                    "size": 1,
+                                    "values": [ 1 ],
                                     "varname": "select-keys"
                                 }
                             },
@@ -12653,7 +12646,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 44.0, 215.0, 211.5, 35.0 ],
+                    "patching_rect": [ 44.0, 215.0, 215.0, 35.0 ],
                     "text": "readfolder @name audio @type audio @recursive 1"
                 }
             },
@@ -13005,7 +12998,7 @@
                     "cursor_noringoffset": 0,
                     "cursor_numextracursors": 0,
                     "cursor_outputdata": 0,
-                    "cursor_position": [ 281.1270961429603, 0.14368327462004102 ],
+                    "cursor_position": [ 1.0, 0.14368327462004102 ],
                     "cursor_shape": "cross",
                     "cursor_size": 3.0,
                     "cursor_sizeunit": 1,
@@ -13036,7 +13029,7 @@
                     "enablemousewheel": 0,
                     "externalfiles": 1,
                     "filename": "",
-                    "foremost": 2,
+                    "foremost": 1,
                     "freeze": 0,
                     "id": "obj-216",
                     "layout": 0,
@@ -13062,7 +13055,7 @@
                     "parameter_enable": 0,
                     "patching_rect": [ 533.5, 161.0, 512.0, 474.75 ],
                     "rangeruler_bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
-                    "rangeruler_bgcolordefault": 1,
+                    "rangeruler_bgcolordefault": 0,
                     "rangeruler_fgcolor": [ 0.129412, 0.129412, 0.129412, 1.0 ],
                     "rangeruler_fgcolordefault": 1,
                     "rangeruler_grid": 0,
